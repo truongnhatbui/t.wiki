@@ -151,3 +151,63 @@ IMAGE CREDIT
 https://lnkd.in/dyGnbc46
 
 ![Example Of A Microservices System](https://media-exp1.licdn.com/dms/image/C4D22AQHVav6Ol7SZVw/feedshare-shrink_2048_1536/0/1641241655269?e=1644451200&v=beta&t=qRIhmX2p6KvdnNByeZq3Iplh7aQhz8iXnr2nT_cuUCc)
+
+Microservices Book
+Microservices are highly useful distributed, enterprise software system that is applicable in almost any business industry or economic sector of today's economy. They represent many flavors with different advantages, disadvantages and features specific to individual services and to microservices as a collective software platform.
+
+Microservices architecture has different types of design patterns based upon a product / software's requirements, business usage and others. If microservices are not carefully designed, built or tested then they can result in different issues, complexities in testing, debugging, observability and governance and can be 5-7 times more complicated then an average monolith application of same business features.
+
+FACTORS THAT EFFECT MICRO-SERVICES
+
+1. Deploy a service
+2. Inter service communication
+3. Testing microservices
+4. Managing transactions
+5. External API communication
+6. Transactions
+7. Rollbacks & Reverts
+8. Distributed Systems
+9. Database (Shared or Per Service)
+10. Event driven communication
+11. Replication
+12. Interoperability
+13. Decomposition
+14. Migration Patterns
+15. Monolithic to Microservices
+
+There are close to 30 different design patterns for microservices. But along with many benefits a software gets more complicated if its components are built using microservices. It gets really complex to deal with the following issues team have in microservices architecture
+
+THINGS TO CONSIDER
+
+Microservices are highly useful in dividing your application into smaller services each dealing with a specific business feature. But they are highly complicated to manage, test, deploy, observe, monitor and trace changes, user experience, actions and transactions. Similarly, they are also complicated to deal with data concurrency, consistency issues due to multiple databases and multiple UI components (micro-frontends) applied within the ecosystem.
+
+1. Distributed Transactions
+2. Logging
+3. Monitoring
+4. Standardization
+5. Security
+6. Performance
+7. Data Concurrency
+8. Debugging
+9. Testing
+10. Rollback
+11. Versioning
+12. Maintenance
+13. Development
+14. Debugging
+15. Governance
+16. Organization
+17. Management
+
+An excellent book for microservices patterns which is a must read for enterprise architects, microservices experts, software developers, software engineers working on microservices architecture.
+
+FINAL NOTES
+
+Its estimated that same monolith if converted into microservices can give many benefits of scalability, efficiency of development and use of new technologies. But on the flip side microservices can be 7-8 times more complicated
+
+BOOK LINK (DESIGN PATTERNS)
+https://lnkd.in/eBTfbsC
+
+IMAGE CREDIT & SOUCE
+https://lnkd.in/dyGnbc46
+![Microservices](https://media-exp1.licdn.com/dms/image/C4D22AQHt9qeG5i5DAQ/feedshare-shrink_1280/0/1641226755370?e=1644451200&v=beta&t=zORHSQPKvmVBnF5wpiLQC24eOcXYx0SbCvr-w2Lhchs)
