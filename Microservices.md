@@ -211,3 +211,66 @@ https://lnkd.in/eBTfbsC
 IMAGE CREDIT & SOUCE
 https://lnkd.in/dyGnbc46
 ![Microservices](https://media-exp1.licdn.com/dms/image/C4D22AQHt9qeG5i5DAQ/feedshare-shrink_1280/0/1641226755370?e=1644451200&v=beta&t=zORHSQPKvmVBnF5wpiLQC24eOcXYx0SbCvr-w2Lhchs)
+
+Loosely coupled independent, autonomous, feature specific services having their own Technology, Tools Stack, DBMS and normally UI components
+
+OBSERVABILITY
+
+Its a must to have Observability for our Microservices. Its Process, Strategy, Mechanism and Tools to better understand and find issues or details about your Application by Logging, Monitoring, Metrics, Tracing, Alerts, Performance, Resource Tracking and Dashboards (Examples include : NewRelic, AppDymanics, Dynatrace, Splunk, DatadogHq)
+
+RESPECT FAILURES AND ADDRESS THEM FOR FUTURE
+
+Microservices are highly complicated and difficult when dealing with many services and dealing with different DevOps Tools, Technologies and Strategies. Its common to find issues, errors and bugs in your system for a particular Transaction or Instance. Therefore, learn from Observability and implement better solutions to Existing Structure
+
+AUTO-RECOVERY
+
+Have Auto Recovery mechanism in place that helps services get rollbacked if required in case of emergency
+
+AUTOMATION
+
+Have Automated Testing, Automated Build and Automated Deployment phases in your DevOps Pipeline and Release Strategy
+to better deal with errors
+
+MICRO-SERVICE DESIGN PATTERNS (LINK) : https://lnkd.in/exa8bTr
+
+DECOMPOSITION DESIGN PATTERNS
+
+Look for Decomposition Design Patterns when decomposing your Monolithic to Microservices
+
+INTEGRATION DESIGN PATTERNS
+
+Look for Integration Design Patterns when Integration with other Services, APIs, Functions or Cloud Services
+
+DATABASE DESIGN PATTERNS
+
+Look for Database Design Patterns when dealing with DBMS (NoSQL or SQL) and how to divide and organize data along with issues in case of NoSQL or limitations in case of SQL
+
+OBSERVABILITY DESIGN PATTERNS
+
+Look for Observability Design Patterns when dealing with operations (Logging, Monitoring, Tracing, Alerts, Metrics, Dashboards, Stats..)
+
+CROSS CUTTING CONCERNS DESIGN PATTERNS
+
+Look for Cross Cutting Design Patterns when dealing with Base Service, Authentication, Authorization, Standardizations
+
+AVOID TOO MANY TOOLS AND TECHNOLOGIES
+
+Make your product and DevOps process simpler if possible as microservices are already very complicated
+
+DON'T FORGET UI
+
+Look for Micro Frontends. This is generally ignored in microservices. Its better than having single monolithic UI
+
+DON'T HAVE TOO MANY SERVICES
+
+No need to have so many services, having less is easier to handle and scale. Similarly they are also easier to governance, observe, monitor and manage
+
+DISTRIBUTED TRACING
+
+This can become a hell in bigger ecosystem when 100s of services communicate with each other for each and every transaction and make development, testing, debugging and monitoring a tough job
+
+IMAGE CREDIT & SOURCE
+https://lnkd.in/e4sUK5jJ
+https://lnkd.in/e8sk-kJt
+
+![](https://media-exp1.licdn.com/dms/image/C4E22AQGaXyfKouAHDA/feedshare-shrink_2048_1536/0/1641699898864?e=1644451200&v=beta&t=oUfFMUovjEmrFvoExw8MGhjJqiEG0N87F8ai8M4SkCI)
